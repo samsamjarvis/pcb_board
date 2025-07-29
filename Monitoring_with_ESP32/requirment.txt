@@ -1,0 +1,8 @@
+---
+
+### requirement.txt
+
+`txt
+flask
+flask-socketio
+pyserial

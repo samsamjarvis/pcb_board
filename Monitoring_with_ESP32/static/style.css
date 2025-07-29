@@ -1,0 +1,27 @@
+body {
+  background: #0d0d0d;
+  color: #fff;
+  font-family: 'Segoe UI', sans-serif;
+  text-align: center;
+  padding: 40px;
+  margin: 0;
+}
+
+h1 {
+  color: #ff0000;
+  margin-bottom: 10px;
+}
+
+h2 {
+  color: #ffd700;
+  margin-bottom: 30px;
+}
+
+canvas {
+  background-color: #222;
+  border-radius: 15px;
+  padding: 20px;
+  margin: auto;
+  display: block;
+  max-width: 90%;
+}
