@@ -22,6 +22,7 @@ def index():
 
 def read_searial():
     while True:
+        
         try:
             if ser.in_waiting:
                 temp = ser.readline().decode().strip()
